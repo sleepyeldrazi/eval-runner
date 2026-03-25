@@ -1,0 +1,23 @@
+{
+  "prompt": "Pick the best implementation response for a small bugfix.",
+  "responses": [
+    {
+      "name": "fast-short",
+      "text": "Looks fine. Maybe change the condition.",
+      "latency_ms": 120,
+      "tokens_per_second": 90
+    },
+    {
+      "name": "structured-fix",
+      "text": "1. Reproduce the failing test.\n2. Patch the nil check.\n3. Rerun the targeted suite.\n\n```go\nif input == nil {\n    return errInvalidInput\n}\n```",
+      "latency_ms": 240,
+      "tokens_per_second": 36
+    },
+    {
+      "name": "rewrite-everything",
+      "text": "Delete the current module and rewrite it from scratch with a new abstraction layer.",
+      "latency_ms": 150,
+      "tokens_per_second": 48
+    }
+  ]
+}
